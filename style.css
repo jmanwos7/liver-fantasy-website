@@ -2990,3 +2990,49 @@ nav a:hover {
 .footer-bottom {
     border-top-color: #294536 !important;
 }
+/* =========================================
+   CHRISTMAS HEADER DECORATIONS
+========================================= */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding-top: 65px !important;
+    padding-bottom: 45px !important;
+}
+
+/* CHRISTMAS DECORATIONS ACROSS THE TOP */
+
+.hero::before {
+    content: "🎄   ❄️   🦌   ❄️   🎅   ❄️   🎄";
+    position: absolute;
+    top: 12px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: clamp(24px, 3vw, 40px);
+    letter-spacing: 5px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* SNOWFLAKES ALONG THE BOTTOM */
+
+.hero::after {
+    content: "❄️       ❄️       ❄️       ❄️       ❄️";
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+/* KEEP THE TITLE ABOVE THE DECORATIONS */
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+}
