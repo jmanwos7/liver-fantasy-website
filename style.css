@@ -2902,6 +2902,90 @@ nav a:hover {
 .footer-links a:hover {
     color: #D4AF37 !important;
 }
+/* =========================================
+   CHRISTMAS THEME - NO GOLD
+========================================= */
+
+/* REMOVE GOLD FROM ALL TEXT AND ACCENTS */
+
+h2,
+.playoff-section-title,
+.eyebrow,
+.hero h1 span,
+nav a:hover,
+.matchup-vs,
+.standings-rank,
+.playoff-seed,
+.playoff-percentage,
+.update-label,
+.feature-label,
+.news-category,
+.news-card a,
+.rumor-number,
+.rumor-item h4,
+.champion-year,
+.history-percentage,
+.history-championships,
+.footer-brand h3 span,
+.footer-links a:hover {
+    color: #B3262D !important;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(135deg, #123524, #1B4933) !important;
+    border-bottom-color: #B3262D !important;
+}
+
+.hero-buttons a:hover {
+    background: #FFFFFF !important;
+    color: #123524 !important;
+}
+
+/* NAVIGATION */
+
+nav a:hover {
+    color: #B3262D !important;
+}
+
+/* MATCHUPS */
+
+#matchups > div:hover,
+.matchup-card:hover {
+    border-color: #B3262D !important;
+}
+
+/* PLAYOFFS */
+
+.playoff-section-title {
+    border-bottom-color: #B3262D !important;
+}
+
+/* HOMEPAGE CARDS */
+
+.news-card:hover,
+.news-story-grid .news-story:hover {
+    border-color: #B3262D !important;
+}
+
+/* CHAMPIONS */
+
+.champion:hover {
+    background: #214832 !important;
+}
+
+/* HISTORY */
+
+#history-table {
+    border-color: #294536 !important;
+}
+
+/* FOOTER */
+
+.footer-links a:hover {
+    color: #B3262D !important;
+}
 
 .footer-bottom {
     border-top-color: #294536 !important;
