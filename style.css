@@ -2668,3 +2668,241 @@ nav a:hover {
 .footer-bottom {
     border-top-color: #294536 !important;
 }
+/* =========================================
+   CHRISTMAS THEME - COLOR OVERRIDES
+========================================= */
+
+/* MAIN COLORS */
+
+body {
+    background: #080D0A !important;
+    color: #FFFFFF !important;
+}
+
+h2,
+.playoff-section-title {
+    color: #D4AF37 !important;
+}
+
+/* HEADER */
+
+.hero {
+    background: linear-gradient(135deg, #123524, #1B4933) !important;
+    border-bottom-color: #B3262D !important;
+}
+
+.eyebrow,
+.hero h1 span {
+    color: #D4AF37 !important;
+}
+
+.hero h1 {
+    color: #FFFFFF !important;
+}
+
+.season {
+    color: #FFFFFF !important;
+}
+
+/* BUTTONS AND NAVIGATION */
+
+.hero-buttons a {
+    background: #B3262D !important;
+    color: #FFFFFF !important;
+}
+
+.hero-buttons a:hover {
+    background: #D4AF37 !important;
+    color: #080D0A !important;
+}
+
+nav {
+    background: #123524 !important;
+    border-bottom-color: #B3262D !important;
+}
+
+nav a {
+    color: #FFFFFF !important;
+}
+
+nav a:hover {
+    color: #D4AF37 !important;
+}
+
+/* MATCHUPS */
+
+#matchups > div {
+    background: linear-gradient(135deg, #14271D, #0A120D) !important;
+    border-color: #294536 !important;
+    border-left-color: #B3262D !important;
+}
+
+#matchups > div:hover {
+    border-color: #D4AF37 !important;
+}
+
+#matchups h3 {
+    color: #D4AF37 !important;
+    border-bottom-color: #294536 !important;
+}
+
+.matchup-vs {
+    color: #D4AF37 !important;
+}
+
+/* STANDINGS */
+
+#standings {
+    background: #294536 !important;
+    border-color: #294536 !important;
+}
+
+#standings > div {
+    background: #10251A !important;
+}
+
+#standings > div:hover {
+    background: #214832 !important;
+}
+
+#standings .standings-header {
+    background: #B3262D !important;
+    color: #FFFFFF !important;
+}
+
+#standings .standings-header p {
+    color: #FFFFFF !important;
+}
+
+.standings-rank {
+    color: #D4AF37 !important;
+}
+
+/* PLAYOFFS */
+
+.playoff-section-title {
+    border-bottom-color: #B3262D !important;
+}
+
+.playoff-team,
+.playoff-odds-row,
+#playoff-probabilities > div {
+    background: #10251A !important;
+    border-color: #294536 !important;
+}
+
+.playoff-team {
+    border-left-color: #B3262D !important;
+}
+
+.playoff-team:hover,
+.playoff-odds-row:hover {
+    background: #214832 !important;
+    border-color: #D4AF37 !important;
+}
+
+.playoff-seed,
+.playoff-percentage {
+    color: #D4AF37 !important;
+}
+
+.playoff-team-name,
+.playoff-odds-team {
+    color: #FFFFFF !important;
+}
+
+/* HOMEPAGE CARDS AND NEWS */
+
+.weekly-update,
+.home-feature-card,
+.news-card,
+.news-story,
+.rumor-box,
+.leader-card {
+    background: linear-gradient(135deg, #14271D, #0A120D) !important;
+    border-color: #294536 !important;
+}
+
+.weekly-update,
+.cooking-card,
+.featured-news {
+    border-left-color: #B3262D !important;
+}
+
+.fraud-card {
+    border-left-color: #B3262D !important;
+}
+
+.news-card,
+.leader-card {
+    border-top-color: #B3262D !important;
+}
+
+.update-label,
+.feature-label,
+.news-category,
+.rumor-number,
+.rumor-item h4,
+.news-card a,
+.champion-year {
+    color: #D4AF37 !important;
+}
+
+/* CHAMPIONS */
+
+.champions-bar,
+.champions-title,
+.champion {
+    background: #10251A !important;
+    border-color: #294536 !important;
+}
+
+.champions-title p,
+.champion-name {
+    color: #FFFFFF !important;
+}
+
+/* HISTORY */
+
+#history-table {
+    background: #10251A !important;
+    border-color: #D4AF37 !important;
+}
+
+#history-table .history-header {
+    background: #B3262D !important;
+}
+
+#history-table .history-header p {
+    color: #FFFFFF !important;
+}
+
+#history-table .history-row {
+    background: #10251A !important;
+    border-top-color: #294536 !important;
+}
+
+#history-table .history-row:hover {
+    background: #214832 !important;
+}
+
+.history-percentage,
+.history-championships {
+    color: #D4AF37 !important;
+}
+
+/* FOOTER */
+
+.site-footer {
+    background: #080D0A !important;
+    border-top-color: #B3262D !important;
+}
+
+.footer-brand h3 span,
+.footer-links a:hover {
+    color: #D4AF37 !important;
+}
+
+.footer-bottom {
+    border-top-color: #294536 !important;
+}
